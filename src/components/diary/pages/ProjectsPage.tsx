@@ -3,17 +3,6 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
-    title: "Diary Design Studio - Portfolio Project",
-    features: [
-      "Role: Full-Stack Developer & UI Designer",
-      "Design Approach: Skeuomorphic Stationery Design blending vintage textures with modern 3D animations.",
-      "Immersive UI: Created a 'Desk Scene' environment using radial vignettes and multi-layered CSS oak wood grain.",
-      "Tactile 3D Motion: Developed a natural 130° page-flip system with skew, depth, and brightness effects.",
-      "Custom Detailing: Built hand-stitched leather borders, metallic binder rings, and interactive bookmark tabs."
-    ],
-    tags: ["React.js", "Framer Motion", "Tailwind CSS", "Lucide", "UI/UX Design"]
-  },
-  {
     title: "SIGNLY - Learning Tool for Deaf & Mute",
     features: [
       "Developed an inclusive web-based learning platform for deaf and mute students.",
